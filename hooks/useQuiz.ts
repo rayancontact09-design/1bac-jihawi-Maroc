@@ -8,6 +8,6 @@ import { QuizService } from '@/services/QuizService';
 export function useQuiz(subjectId: SubjectId) {
   return useQuery({
     queryKey: queryKeys.quiz(subjectId),
-    queryFn: () => QuizService.getBySubject(subjectId),
+    queryFn: () => QuizService.getQuiz(subjectId),
   });
 }

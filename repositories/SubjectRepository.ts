@@ -8,11 +8,11 @@ import type { Subject, SubjectId } from '@/models/Subject';
  * methods.
  */
 export const SubjectRepository = {
-  async getAll(): Promise<Subject[]> {
+  async getSubjects(): Promise<Subject[]> {
     return subjects;
   },
 
-  async getById(id: SubjectId): Promise<Subject> {
+  async getSubjectById(id: SubjectId): Promise<Subject> {
     return getSubjectById(id);
   },
 };

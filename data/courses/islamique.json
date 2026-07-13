@@ -1,0 +1,142 @@
+[
+  {
+    "id": "islamique-lesson-w1-tazkia",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-1",
+    "title": "التزكية: الإيمان والغيب",
+    "order": 1
+  },
+  {
+    "id": "islamique-lesson-w1-iqtidaa",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-1",
+    "title": "الاقتداء: صلح الحديبية وفتح مكة",
+    "order": 2
+  },
+  {
+    "id": "islamique-lesson-w1-istijaba",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-1",
+    "title": "الاستجابة: فقه الأسرة: الزواج - الأحكام والمقاصد",
+    "order": 3
+  },
+  {
+    "id": "islamique-lesson-w1-qist",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-1",
+    "title": "القسط: حق الله: الوفاء بالأمانة والمسؤولية",
+    "order": 4
+  },
+  {
+    "id": "islamique-lesson-w1-hikma",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-1",
+    "title": "الحكمة: الطهارة والاستحقاق أساس التكليف",
+    "order": 5
+  },
+  {
+    "id": "islamique-lesson-w2-tazkia",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-2",
+    "title": "التزكية: الإيمان والعلم",
+    "order": 1
+  },
+  {
+    "id": "islamique-lesson-w2-iqtidaa",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-2",
+    "title": "الاقتداء: الرسول صلى الله عليه وسلم معلما ومستفتيا",
+    "order": 2
+  },
+  {
+    "id": "islamique-lesson-w2-istijaba",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-2",
+    "title": "الاستجابة: فقه الأسرة: الطلاق - الأحكام والمقاصد",
+    "order": 3
+  },
+  {
+    "id": "islamique-lesson-w2-qist",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-2",
+    "title": "القسط: حق النفس: العمر واليقين",
+    "order": 4
+  },
+  {
+    "id": "islamique-lesson-w2-atiya",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-2",
+    "title": "العطية: العفو والتسامح",
+    "order": 5
+  },
+  {
+    "id": "islamique-lesson-w3-tazkia",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-3",
+    "title": "التزكية: الإيمان والفلسفة",
+    "order": 1
+  },
+  {
+    "id": "islamique-lesson-w3-iqtidaa",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-3",
+    "title": "الاقتداء: نماذج للتآسي: عثمان بن عفان؛ قوة البذل والحياء",
+    "order": 2
+  },
+  {
+    "id": "islamique-lesson-w3-istijaba",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-3",
+    "title": "الاستجابة: فقه الأسرة: رعاية الأطفال وتقويمهم",
+    "order": 3
+  },
+  {
+    "id": "islamique-lesson-w3-qist",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-3",
+    "title": "القسط: حق الغير: العفة والحياء",
+    "order": 4
+  },
+  {
+    "id": "islamique-lesson-w3-hikma",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-3",
+    "title": "الحكمة: وقاية المجتمع من تفشي الفواحش",
+    "order": 5
+  },
+  {
+    "id": "islamique-lesson-w4-tazkia",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-4",
+    "title": "التزكية: الإيمان وعمار الأرض",
+    "order": 1
+  },
+  {
+    "id": "islamique-lesson-w4-iqtidaa",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-4",
+    "title": "الاقتداء: الرسول صلى الله عليه وسلم في بيئته",
+    "order": 2
+  },
+  {
+    "id": "islamique-lesson-w4-istijaba",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-4",
+    "title": "الاستجابة: فقه الأسرة: الأسرة نواة المجتمع",
+    "order": 3
+  },
+  {
+    "id": "islamique-lesson-w4-qist",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-4",
+    "title": "القسط: حق البيئة: التوسط والاعتدال في استغلال البيئة",
+    "order": 4
+  },
+  {
+    "id": "islamique-lesson-w4-hikma",
+    "subjectId": "islamique",
+    "categoryId": "islamique-cat-wahda-4",
+    "title": "الحكمة: حديث السبعة الذين يظلهم الله",
+    "order": 5
+  }
+]

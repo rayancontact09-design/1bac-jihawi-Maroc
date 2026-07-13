@@ -1,6 +1,6 @@
-import { router } from 'expo-router';
-import { Pressable, StyleSheet, View } from 'react-native';
+import { StyleSheet, View } from 'react-native';
 
+import { DetailHeader } from '@/components/layout/DetailHeader';
 import { Icon } from '@/components/ui/Icon';
 import { FadeInView, ScaleInView } from '@/components/ui/Motion';
 import { Screen } from '@/components/ui/Screen';
@@ -24,16 +24,8 @@ export interface FeaturePlaceholderScreenProps {
 export function FeaturePlaceholderScreen({ subject, feature }: FeaturePlaceholderScreenProps) {
   return (
     <Screen>
-      <FadeInView style={styles.topBar}>
-        <Pressable
-          onPress={() => router.back()}
-          accessibilityRole="button"
-          accessibilityLabel="Retour"
-          hitSlop={8}
-          style={styles.backButton}
-        >
-          <Icon name="chevron-left" size={22} color={colors.textPrimary} />
-        </Pressable>
+      <FadeInView>
+        <DetailHeader />
       </FadeInView>
 
       <View style={styles.content}>
@@ -60,20 +52,6 @@ export function FeaturePlaceholderScreen({ subject, feature }: FeaturePlaceholde
 }
 
 const styles = StyleSheet.create({
-  topBar: {
-    paddingHorizontal: spacing[20],
-    paddingTop: spacing[8],
-  },
-  backButton: {
-    width: 40,
-    height: 40,
-    borderRadius: radius.full,
-    backgroundColor: colors.surfaceAlt,
-    borderWidth: 1,
-    borderColor: colors.border,
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
   content: {
     flex: 1,
     alignItems: 'center',

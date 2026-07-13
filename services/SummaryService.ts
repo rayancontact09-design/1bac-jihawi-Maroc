@@ -3,7 +3,7 @@ import type { Summary } from '@/models/Summary';
 import { SummaryRepository } from '@/repositories/SummaryRepository';
 
 export const SummaryService = {
-  async getBySubject(subjectId: SubjectId): Promise<Summary[]> {
-    return SummaryRepository.getBySubject(subjectId);
+  async getSummaries(subjectId: SubjectId): Promise<Summary[]> {
+    return SummaryRepository.getSummaries(subjectId);
   },
 };

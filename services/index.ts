@@ -1,6 +1,10 @@
 export { SubjectService } from './SubjectService';
-export { CourseService } from './CourseService';
+export { SectionService } from './SectionService';
+export { CategoryService } from './CategoryService';
+export { LessonService } from './LessonService';
 export { SummaryService } from './SummaryService';
-export { ExamService } from './ExamService';
+export { AssignmentService } from './AssignmentService';
+export { RegionalExamService } from './RegionalExamService';
 export { QuizService } from './QuizService';
+export { FavoriteService } from './FavoriteService';
 export { OnboardingService } from './OnboardingService';

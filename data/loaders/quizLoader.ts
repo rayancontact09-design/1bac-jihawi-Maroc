@@ -1,7 +1,7 @@
-import arabeQuiz from '@/assets/data/arabe/quiz.json';
-import francaisQuiz from '@/assets/data/francais/quiz.json';
-import islamiqueQuiz from '@/assets/data/islamique/quiz.json';
-import socialQuiz from '@/assets/data/social/quiz.json';
+import arabeQuiz from '@/data/quizzes/arabe.json';
+import francaisQuiz from '@/data/quizzes/francais.json';
+import islamiqueQuiz from '@/data/quizzes/islamique.json';
+import socialQuiz from '@/data/quizzes/social.json';
 import type { Quiz } from '@/models/Quiz';
 
 import { createSubjectContentLoader } from './createSubjectContentLoader';

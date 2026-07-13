@@ -1,0 +1,121 @@
+[
+  {
+    "id": "arabe-lesson-anwaa-khitab",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-nusus",
+    "title": "أنواع الخطاب",
+    "order": 1
+  },
+  {
+    "id": "arabe-lesson-qadaya-muasira",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-nusus",
+    "title": "قضايا معاصرة",
+    "order": 2
+  },
+  {
+    "id": "arabe-lesson-mafahim",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-nusus",
+    "title": "المفاهيم",
+    "order": 3
+  },
+  {
+    "id": "arabe-lesson-qiyam-insaniya-chir",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-nusus",
+    "title": "قيم إنسانية في الشعر العربي",
+    "order": 4
+  },
+  {
+    "id": "arabe-lesson-tamyiz",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "التمييز",
+    "order": 1
+  },
+  {
+    "id": "arabe-lesson-adad",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "العدد",
+    "order": 2
+  },
+  {
+    "id": "arabe-lesson-istifham",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "الاستفهام",
+    "order": 3
+  },
+  {
+    "id": "arabe-lesson-amr-nahy",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "الأمر والنهي",
+    "order": 4
+  },
+  {
+    "id": "arabe-lesson-masadir",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "المصادر",
+    "order": 5
+  },
+  {
+    "id": "arabe-lesson-nisba",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "النسبة",
+    "order": 6
+  },
+  {
+    "id": "arabe-lesson-istiara",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "الاستعارة",
+    "order": 7
+  },
+  {
+    "id": "arabe-lesson-tibaq-muqabala",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "الطباق والمقابلة",
+    "order": 8
+  },
+  {
+    "id": "arabe-lesson-tamanni",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-durus-lughawiya",
+    "title": "التمني",
+    "order": 9
+  },
+  {
+    "id": "arabe-lesson-tahlil-soura",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-taabir",
+    "title": "مهارة تحليل صورة",
+    "order": 1
+  },
+  {
+    "id": "arabe-lesson-tawsii-fikra",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-taabir",
+    "title": "مهارة توسيع فكرة",
+    "order": 2
+  },
+  {
+    "id": "arabe-lesson-rabt-afkar",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-taabir",
+    "title": "مهارة الربط بين الأفكار",
+    "order": 3
+  },
+  {
+    "id": "arabe-lesson-muqarana-istintaj",
+    "subjectId": "arabe",
+    "categoryId": "arabe-cat-taabir",
+    "title": "مهارة المقارنة والاستنتاج",
+    "order": 4
+  }
+]

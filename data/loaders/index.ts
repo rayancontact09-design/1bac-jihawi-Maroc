@@ -1,5 +1,6 @@
-export { loadCourses } from './coursesLoader';
+export { loadCategories } from './categoriesLoader';
+export { loadLessons } from './lessonsLoader';
 export { loadSummaries } from './summariesLoader';
-export { loadDevoirs } from './devoirsLoader';
-export { loadExams } from './examsLoader';
+export { loadAssignments } from './assignmentsLoader';
+export { loadRegionalExams } from './regionalExamsLoader';
 export { loadQuiz } from './quizLoader';

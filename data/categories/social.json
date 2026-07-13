@@ -1,0 +1,16 @@
+[
+  {
+    "id": "social-cat-histoire",
+    "subjectId": "social",
+    "sectionId": "social-lessons",
+    "name": "التاريخ",
+    "order": 1
+  },
+  {
+    "id": "social-cat-geographie",
+    "subjectId": "social",
+    "sectionId": "social-lessons",
+    "name": "الجغرافيا",
+    "order": 2
+  }
+]

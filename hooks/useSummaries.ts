@@ -8,6 +8,6 @@ import { SummaryService } from '@/services/SummaryService';
 export function useSummaries(subjectId: SubjectId) {
   return useQuery({
     queryKey: queryKeys.summaries(subjectId),
-    queryFn: () => SummaryService.getBySubject(subjectId),
+    queryFn: () => SummaryService.getSummaries(subjectId),
   });
 }

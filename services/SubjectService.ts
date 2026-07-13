@@ -7,11 +7,11 @@ import { SubjectRepository } from '@/repositories/SubjectRepository';
  * feature-flagged sources) get added without touching hooks or UI.
  */
 export const SubjectService = {
-  async getAll(): Promise<Subject[]> {
-    return SubjectRepository.getAll();
+  async getSubjects(): Promise<Subject[]> {
+    return SubjectRepository.getSubjects();
   },
 
-  async getById(id: SubjectId): Promise<Subject> {
-    return SubjectRepository.getById(id);
+  async getSubjectById(id: SubjectId): Promise<Subject> {
+    return SubjectRepository.getSubjectById(id);
   },
 };

@@ -1,5 +1,9 @@
 export { SubjectRepository } from './SubjectRepository';
-export { CourseRepository } from './CourseRepository';
+export { SectionRepository } from './SectionRepository';
+export { CategoryRepository } from './CategoryRepository';
+export { LessonRepository } from './LessonRepository';
 export { SummaryRepository } from './SummaryRepository';
-export { ExamRepository } from './ExamRepository';
+export { AssignmentRepository } from './AssignmentRepository';
+export { RegionalExamRepository } from './RegionalExamRepository';
 export { QuizRepository } from './QuizRepository';
+export { FavoriteRepository } from './FavoriteRepository';

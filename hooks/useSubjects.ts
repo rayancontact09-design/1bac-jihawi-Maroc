@@ -7,6 +7,6 @@ import { SubjectService } from '@/services/SubjectService';
 export function useSubjects() {
   return useQuery({
     queryKey: queryKeys.subjects,
-    queryFn: () => SubjectService.getAll(),
+    queryFn: () => SubjectService.getSubjects(),
   });
 }

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "arabe-cat-nusus",
+    "subjectId": "arabe",
+    "sectionId": "arabe-lessons",
+    "name": "دروس النصوص",
+    "order": 1
+  },
+  {
+    "id": "arabe-cat-durus-lughawiya",
+    "subjectId": "arabe",
+    "sectionId": "arabe-lessons",
+    "name": "الدروس اللغوية",
+    "order": 2
+  },
+  {
+    "id": "arabe-cat-taabir",
+    "subjectId": "arabe",
+    "sectionId": "arabe-lessons",
+    "name": "التعبير والإنشاء",
+    "order": 3
+  }
+]

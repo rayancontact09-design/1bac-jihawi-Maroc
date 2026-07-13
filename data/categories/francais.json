@@ -1,0 +1,23 @@
+[
+  {
+    "id": "francais-cat-oeuvres",
+    "subjectId": "francais",
+    "sectionId": "francais-lessons",
+    "name": "Les œuvres",
+    "order": 1
+  },
+  {
+    "id": "francais-cat-linguistique",
+    "subjectId": "francais",
+    "sectionId": "francais-lessons",
+    "name": "Cours linguistiques",
+    "order": 2
+  },
+  {
+    "id": "francais-cat-production-ecrite",
+    "subjectId": "francais",
+    "sectionId": "francais-lessons",
+    "name": "Production écrite",
+    "order": 3
+  }
+]

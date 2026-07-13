@@ -1,8 +1,9 @@
 import { Redirect, useLocalSearchParams } from 'expo-router';
 
 import { subjects } from '@/constants/subjects';
+import { CategoryContentScreen } from '@/features/subjects/CategoryContentScreen';
 import { subjectFeatures } from '@/features/subjects/data/subjectFeatures';
-import { FeaturePlaceholderScreen } from '@/features/subjects/FeaturePlaceholderScreen';
+import { FrancaisCoursScreen } from '@/features/subjects/FrancaisCoursScreen';
 import { routes } from '@/navigation/routes';
 
 export default function SubjectFeatureDetail() {
@@ -14,5 +15,9 @@ export default function SubjectFeatureDetail() {
     return <Redirect href={routes.subjects} />;
   }
 
-  return <FeaturePlaceholderScreen subject={subject} feature={featureConfig} />;
+  if (subject.id === 'francais' && featureConfig.id === 'courses') {
+    return <FrancaisCoursScreen subject={subject} />;
+  }
+
+  return <CategoryContentScreen subject={subject} feature={featureConfig} />;
 }

@@ -1,8 +1,12 @@
 export type { Subject, SubjectId } from './Subject';
+export type { Section, SectionType } from './Section';
 export type { Category } from './Category';
 export type { Attachment, AttachmentType } from './Attachment';
-export type { Course } from './Course';
+export type { Lesson } from './Lesson';
 export type { Summary } from './Summary';
-export type { Exam, ExamKind } from './Exam';
+export type { AssessmentContent } from './AssessmentContent';
+export type { Assignment } from './Assignment';
+export type { RegionalExam } from './RegionalExam';
 export type { Quiz } from './Quiz';
 export type { QuizQuestion } from './QuizQuestion';
+export type { Favorite, FavoriteContentType } from './Favorite';

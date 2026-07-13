@@ -1,0 +1,114 @@
+[
+  {
+    "id": "francais-lesson-boite-a-merveilles",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-oeuvres",
+    "title": "La Boîte à merveilles",
+    "order": 1
+  },
+  {
+    "id": "francais-lesson-antigone",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-oeuvres",
+    "title": "Antigone",
+    "order": 2
+  },
+  {
+    "id": "francais-lesson-dernier-jour-condamne",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-oeuvres",
+    "title": "Le Dernier Jour d'un condamné",
+    "order": 3
+  },
+  {
+    "id": "francais-lesson-enonciation",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "Énonciation",
+    "order": 1
+  },
+  {
+    "id": "francais-lesson-champs-lexicaux",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "Les champs lexicaux",
+    "order": 2
+  },
+  {
+    "id": "francais-lesson-registres-de-langue",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "Les registres de langue",
+    "order": 3
+  },
+  {
+    "id": "francais-lesson-focalisation-point-de-vue",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "La focalisation ou point de vue",
+    "order": 4
+  },
+  {
+    "id": "francais-lesson-figures-de-style",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "Les figures de style",
+    "order": 5
+  },
+  {
+    "id": "francais-lesson-niveaux-de-langue",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "Les niveaux de langue",
+    "order": 6
+  },
+  {
+    "id": "francais-lesson-discours-rapporte",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-linguistique",
+    "title": "Le discours rapporté",
+    "order": 7
+  },
+  {
+    "id": "francais-lesson-etapes-production",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-production-ecrite",
+    "title": "Les étapes de la production",
+    "order": 1
+  },
+  {
+    "id": "francais-lesson-plans-production",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-production-ecrite",
+    "title": "Les plans de la production",
+    "order": 2
+  },
+  {
+    "id": "francais-lesson-arguments",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-production-ecrite",
+    "title": "Les arguments",
+    "order": 3
+  },
+  {
+    "id": "francais-lesson-exemples-production-ecrite",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-production-ecrite",
+    "title": "Exemples de la production écrite",
+    "order": 4
+  },
+  {
+    "id": "francais-lesson-sujets-production-ecrite",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-production-ecrite",
+    "title": "Les sujets de la production écrite",
+    "order": 5
+  },
+  {
+    "id": "francais-lesson-expressions-production",
+    "subjectId": "francais",
+    "categoryId": "francais-cat-production-ecrite",
+    "title": "Les expressions pour la production",
+    "order": 6
+  }
+]

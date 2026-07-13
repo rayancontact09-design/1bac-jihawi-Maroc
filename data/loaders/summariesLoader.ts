@@ -1,7 +1,7 @@
-import arabeSummaries from '@/assets/data/arabe/summaries.json';
-import francaisSummaries from '@/assets/data/francais/summaries.json';
-import islamiqueSummaries from '@/assets/data/islamique/summaries.json';
-import socialSummaries from '@/assets/data/social/summaries.json';
+import arabeSummaries from '@/data/summaries/arabe.json';
+import francaisSummaries from '@/data/summaries/francais.json';
+import islamiqueSummaries from '@/data/summaries/islamique.json';
+import socialSummaries from '@/data/summaries/social.json';
 import type { Summary } from '@/models/Summary';
 
 import { createSubjectContentLoader } from './createSubjectContentLoader';

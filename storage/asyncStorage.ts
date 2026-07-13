@@ -8,6 +8,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 export const StorageKey = {
   hasOnboarded: 'jihawi:hasOnboarded',
   settings: 'jihawi:settings',
+  favorites: 'jihawi:favorites',
 } as const;
 
 export type StorageKeyName = (typeof StorageKey)[keyof typeof StorageKey];

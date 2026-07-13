@@ -1,0 +1,114 @@
+[
+  {
+    "id": "social-lesson-tahawulat-qarn19",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "التحولات الاقتصادية والمالية والاجتماعية والفكرية في العالم خلال القرن 19م",
+    "order": 1
+  },
+  {
+    "id": "social-lesson-tanafus-imbiryali",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "التنافس الإمبريالي واندلاع الحرب العالمية الأولى",
+    "order": 2
+  },
+  {
+    "id": "social-lesson-yaqda-fikriya",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "اليقظة الفكرية بالمشرق العربي",
+    "order": 3
+  },
+  {
+    "id": "social-lesson-idghoutat-istimariya",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "الضغوط الاستعمارية على المغرب ومحاولات الإصلاح",
+    "order": 4
+  },
+  {
+    "id": "social-lesson-uruba-azma-1929",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "أوروبا من نهاية الحرب العالمية الأولى إلى أزمة 1929",
+    "order": 5
+  },
+  {
+    "id": "social-lesson-harb-alamiya-thania",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "الحرب العالمية الثانية (الأسباب والنتائج)",
+    "order": 6
+  },
+  {
+    "id": "social-lesson-nizam-himaya-maghrib",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "نظام الحماية بالمغرب والاستغلال الاستعماري",
+    "order": 7
+  },
+  {
+    "id": "social-lesson-nidal-istiqlal",
+    "subjectId": "social",
+    "categoryId": "social-cat-histoire",
+    "title": "نضال المغرب من أجل تحقيق الاستقلال واستكمال الوحدة الترابية",
+    "order": 8
+  },
+  {
+    "id": "social-lesson-mafhoum-tanmiya",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "مفهوم التنمية: تعدد المقاربات والتقسيمات الكبرى للعالم",
+    "order": 1
+  },
+  {
+    "id": "social-lesson-majal-maghribi",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "المجال المغربي: الموارد الطبيعية والبشرية",
+    "order": 2
+  },
+  {
+    "id": "social-lesson-ikhtiyarat-kubra",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "الاختيارات الكبرى لسياسة إعداد التراب الوطني",
+    "order": 3
+  },
+  {
+    "id": "social-lesson-tahiya-hadariya-rifiya",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "التهيئة الحضرية والريفية: أزمة المدينة والريف",
+    "order": 4
+  },
+  {
+    "id": "social-lesson-alam-arabi-maa-tasahur",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "العالم العربي: مشكل الماء وظاهرة التصحر",
+    "order": 5
+  },
+  {
+    "id": "social-lesson-wilayat-mutahida",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "الولايات المتحدة الأمريكية قوة اقتصادية عظمى",
+    "order": 6
+  },
+  {
+    "id": "social-lesson-itihad-urubi",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "الاتحاد الأوروبي: نحو اندماج شامل",
+    "order": 7
+  },
+  {
+    "id": "social-lesson-sin-quwa-saida",
+    "subjectId": "social",
+    "categoryId": "social-cat-geographie",
+    "title": "الصين قوة اقتصادية صاعدة",
+    "order": 8
+  }
+]
